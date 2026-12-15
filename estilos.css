@@ -595,3 +595,10 @@ body { font-size-adjust:0.5 }
   .featured-label, .hero-label-4, .athletes-label { font-size:13px }
   .mobile-location, .footer-label-4 { font-size:14px }
 }
+
+/* Carrusel de testimonios: etiqueta del motivo y frase real destacada */
+.cita { gap:14px }
+.cita-motivo { align-self:flex-start; background:#EAF2F9; color:#0B4F8A; font-size:13px; font-weight:600; letter-spacing:.04em; padding:6px 12px; border-radius:999px }
+.cita-destacada { margin:2px 0 0; font:italic 500 25px/1.25 'Alegreya', Georgia, serif; font-size-adjust:none; color:#75582E }
+.cita-texto { font-size:17px; color:#4D5E6E }
+@media (max-width:700px) { .cita-destacada { font-size:22px } }
