@@ -8,6 +8,10 @@ menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('expande
 document.addEventListener('click', event => {
   if (!menu.contains(event.target)) toggleMenu(false);
 });
+// Cierra el menú cuando el foco del teclado sale de él
+nav.addEventListener('focusout', event => {
+  if (nav.classList.contains('expanded') && !nav.contains(event.relatedTarget) && event.relatedTarget !== menu) toggleMenu(false);
+});
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && nav.classList.contains('expanded')) {
     toggleMenu(false);
@@ -73,3 +77,21 @@ if (dialog) {
     opener?.focus({ preventScroll: true });
   });
 }
+
+// Carrusel de testimonios: las flechas avanzan una tarjeta
+for (const pista of document.querySelectorAll('.citas-pista')) {
+  const raiz = pista.closest('.citas');
+  for (const btn of raiz.querySelectorAll('.citas-btn')) {
+    btn.addEventListener('click', () => {
+      const paso = pista.querySelector('.cita').getBoundingClientRect().width + 24;
+      pista.scrollBy({ left: paso * Number(btn.dataset.dir), behavior: 'smooth' });
+    });
+  }
+}
+// Al llegar desde «Ver más», abrir ese testimonio completo
+function abrirRelato() {
+  const art = location.hash && document.querySelector(location.hash + '.relato');
+  if (art) art.querySelector('details').open = true;
+}
+abrirRelato();
+window.addEventListener('hashchange', abrirRelato);

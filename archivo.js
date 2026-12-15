@@ -6,7 +6,7 @@ function mostrarRelato() {
 }
 
 window.addEventListener('hashchange', mostrarRelato);
-document.querySelector('.jump-links').addEventListener('click', event => {
+document.querySelector('.jump-links')?.addEventListener('click', event => {
   const enlace = event.target.closest('a');
   if (enlace && enlace.hash === location.hash) mostrarRelato();
 });

@@ -1,4 +1,4 @@
-body { margin:0; font-family:Inter,system-ui,sans-serif; color:#0F2233; background:#F8F6F1 }
+body { margin:0; font-family:'Alegreya Sans',system-ui,sans-serif; color:#0F2233; background:#F8F6F1 }
 a { color:#0B5FA5; text-underline-offset:5px }
 button { font:inherit; cursor:pointer; color:inherit; border:none; background:none; padding:0; text-align:inherit }
 button, a, summary, input, textarea { min-width:44px; min-height:44px; box-sizing:border-box }
@@ -29,14 +29,14 @@ svg { flex:none }
 .caption-list { position: relative; height: 100px }
 .hero-group { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px }
 .hero-label { font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #D9B97F }
-.caption-title { font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.25; color: #ffffff }
+.caption-title { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 22px; line-height: 1.25; color: #ffffff }
 .progress { display: flex; gap: 8px }
 .hero-label-2 { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.25); overflow: hidden }
 .hero-label-3 { display: block; height: 100%; background: #D9B97F }
 .hero-copy { position: relative; max-width: 1280px; margin: 0 auto; padding: 112px 40px 180px 40px; display: flex; flex-direction: column; gap: 28px }
 .hero-label-4 { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #D9B97F }
 .hero-label-5 { width: 28px; height: 1px; background: currentColor }
-.hero-title { margin: 0; max-width: min(46vw, 620px); font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: clamp(44px, 4.6vw, 70px); line-height: 1.04; letter-spacing: -0.025em; animation-delay: .1s }
+.hero-title { margin: 0; max-width: min(46vw, 620px); font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: clamp(44px, 4.6vw, 70px); line-height: 1.04; letter-spacing: -0.025em; animation-delay: .1s }
 .hero-label-6 { display: grid }
 .hero-label-7 { grid-area: 1 / 1 }
 .hero-accent { font-weight: 400; color: #D9B97F }
@@ -50,13 +50,13 @@ svg { flex:none }
 .credential-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; background: rgba(255,255,255,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid #E3E8EC; border-radius: 28px; box-shadow: 0 30px 60px rgba(10,22,34,.16); overflow: hidden }
 .credentials-group { padding: 30px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #E3E8EC }
 .credentials-label { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #75582E }
-.credentials-title { font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.15 }
+.credentials-title { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 26px; line-height: 1.15 }
 .credentials-group-2 { padding: 30px 28px; display: flex; flex-direction: column; gap: 6px }
 .featured { max-width: 1280px; margin: 0 auto; padding: 120px 40px 110px; display: flex; flex-direction: column; gap: 40px }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px }
 .featured-group { display: flex; flex-direction: column; gap: 14px }
 .featured-label { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #75582E }
-.featured-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 56px; line-height: 1.05; letter-spacing: -0.02em }
+.featured-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 56px; line-height: 1.05; letter-spacing: -0.02em }
 .featured-link { font-weight: 600; font-size: 17px; padding: 12px 0; text-decoration: none }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
 .care-card { text-decoration: none; color: #0F2233; background: #ffffff; border: 1px solid #E3E8EC; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column }
@@ -71,8 +71,8 @@ svg { flex:none }
 .practice-photo { grid-column: span 6; position: relative }
 .practice-image { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 32px 32px 160px 32px; display: block }
 .practice-figure { margin: 0; position: absolute; right: -36px; top: 48px; max-width: 300px; background: #0A1622; color: #ffffff; border-radius: 22px; padding: 26px 28px 22px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 20px 40px rgba(10,22,34,.25) }
-.practice-label { font-family: Fraunces, Georgia, serif; font-size: 64px; line-height: .6; color: #D9B97F; height: 26px }
-.practice-blockquote { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2 }
+.practice-label { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-size: 64px; line-height: .6; color: #D9B97F; height: 26px }
+.practice-blockquote { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 28px; line-height: 1.2 }
 .practice-figcaption { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #D9B97F }
 .practice-copy { grid-column: span 6; display: flex; flex-direction: column; gap: 24px }
 .practice-accent { font-weight: 400; color: #13324F }
@@ -82,21 +82,21 @@ svg { flex:none }
 .athletes-group { max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 48px }
 .athletes-heading { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px; align-items: end }
 .athletes-group-2 { grid-column: span 7; display: flex; flex-direction: column; gap: 18px }
-.athletes-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 64px; line-height: 1.02; letter-spacing: -0.02em }
+.athletes-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 64px; line-height: 1.02; letter-spacing: -0.02em }
 .athletes-text { grid-column: span 5; margin: 0; font-size: 18px; line-height: 1.65; color: #C9D3DC }
 .athletes-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px }
 .athletes-figure { margin: 0; grid-column: span 5; position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 5 }
 .athletes-image { width: 100%; height: 100%; object-fit: cover; display: block }
 .athletes-figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 22px 20px; background: linear-gradient(to top, rgba(6,14,22,.88), rgba(6,14,22,0)); color: #ffffff; display: flex; flex-direction: column; gap: 2px }
-.athletes-title { font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 24px }
+.athletes-title { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 24px }
 .athletes-label { font-size: 14px; color: #D9C29A }
 .athletes-figure-2 { margin: 0; grid-column: span 4; position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 5 }
 .athletes-figure-3 { margin: 0; grid-column: span 3; position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 2 / 5 }
 .athletes-figure-4 { margin: 0; grid-column: span 3; position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 1 / 1 }
 .athletes-figure-5 { margin: 0; grid-column: span 6; position: relative; border-radius: 24px; overflow: hidden; aspect-ratio: 2 / 1 }
 .endorsement { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; border-top: 1px solid rgba(255,255,255,.15); padding-top: 32px }
-.athletes-blockquote { margin: 0; max-width: 40em; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px; line-height: 1.3 }
-.athletes-label-2 { display: block; margin-top: 10px; font-family: Inter, system-ui, sans-serif; font-size: 15px; color: #C9D3DC }
+.athletes-blockquote { margin: 0; max-width: 40em; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 30px; line-height: 1.3 }
+.athletes-label-2 { display: block; margin-top: 10px; font-family: 'Alegreya Sans', system-ui, sans-serif; font-size: 15px; color: #C9D3DC }
 .athletes-link { color: #ffffff; font-weight: 600; font-size: 17px; padding: 16px 26px; border: 1.5px solid rgba(255,255,255,.5); border-radius: 16px; text-decoration: none }
 .video-section { max-width: 1280px; margin: 0 auto; padding: 120px 40px 0; display: flex; flex-direction: column; gap: 40px }
 .video-link { display: inline-flex; align-items: center; min-height: 44px; color: #0B5FA5; font-weight: 600; font-size: 17px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px }
@@ -107,14 +107,14 @@ svg { flex:none }
 .video-label-2 { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 76px; height: 76px; border-radius: 38px; background: rgba(255,255,255,.92); display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 30px rgba(6,14,22,.3) }
 .video-label-3 { position: absolute; left: 18px; bottom: 14px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #ffffff }
 .video-caption { display: flex; flex-direction: column; gap: 4px }
-.video-title { font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 26px }
+.video-title { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 26px }
 .video-label-4 { font-size: 16px; color: #4D5E6E }
 .disclaimer { margin: 0; font-size: 14px; color: #4D5E6E }
 .profile { max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 56px; align-items: center }
 .profile-photo { grid-column: span 5 }
 .profile-image { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 160px 32px 32px 32px; display: block }
 .profile-copy { grid-column: span 7; display: flex; flex-direction: column; gap: 22px }
-.profile-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 60px; line-height: 1.02; letter-spacing: -0.02em }
+.profile-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 60px; line-height: 1.02; letter-spacing: -0.02em }
 .profile-text { margin: 0; font-size: 16px; color: #4D5E6E }
 .profile-group { display: flex; gap: 32px; flex-wrap: wrap }
 .profile-link { align-self: center; display: inline-flex; align-items: center; min-height: 44px; color: #0B5FA5; font-weight: 600; font-size: 17px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px }
@@ -122,20 +122,20 @@ svg { flex:none }
 .faq { background: linear-gradient(180deg, #E9EEF2 0%, #F1F4F6 100%); border-top: 1px solid #DCE3E9; border-bottom: 1px solid #DCE3E9 }
 .faq-inner { max-width: 1280px; margin: 0 auto; padding: 110px 40px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 56px; align-items: start }
 .faq-heading { grid-column: span 4; display: flex; flex-direction: column; gap: 18px; position: sticky; top: 40px }
-.faq-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 52px; line-height: 1.04; letter-spacing: -0.02em }
+.faq-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 52px; line-height: 1.04; letter-spacing: -0.02em }
 .faq-group { margin-top: 14px; background: #13324F; color: #ffffff; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 14px }
 .faq-label { font-size: 16px; line-height: 1.55; color: #DCE3E9 }
 .faq-link { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; color: #ffffff; font-weight: 600; font-size: 17px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px }
 .answers { grid-column: span 8; display: flex; flex-direction: column; gap: 14px }
 .faq-details { background: #ffffff; border-radius: 20px; border-left: 4px solid transparent; box-shadow: 0 1px 0 #DCE3E9, 0 12px 30px rgba(15,34,51,.06) }
-.faq-summary { list-style: none; min-height: 76px; padding: 0 26px; display: flex; align-items: center; justify-content: space-between; gap: 20px; cursor: pointer; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 23px; color: #0F2233 }
-.faq-label-2 { flex: none; width: 40px; height: 40px; border-radius: 20px; background: #0B5FA5; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: Inter, sans-serif; font-size: 22px }
+.faq-summary { list-style: none; min-height: 76px; padding: 0 26px; display: flex; align-items: center; justify-content: space-between; gap: 20px; cursor: pointer; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 23px; color: #0F2233 }
+.faq-label-2 { flex: none; width: 40px; height: 40px; border-radius: 20px; background: #0B5FA5; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: 'Alegreya Sans', sans-serif; font-size: 22px }
 .faq-text { margin: 0; padding: 0 92px 26px 26px; font-size: 17px; line-height: 1.65; color: #4D5E6E }
-.faq-label-3 { flex: none; width: 40px; height: 40px; border-radius: 20px; background: #E9EEF2; color: #13324F; display: flex; align-items: center; justify-content: center; font-family: Inter, sans-serif; font-size: 22px }
+.faq-label-3 { flex: none; width: 40px; height: 40px; border-radius: 20px; background: #E9EEF2; color: #13324F; display: flex; align-items: center; justify-content: center; font-family: 'Alegreya Sans', sans-serif; font-size: 22px }
 .closing { max-width: 1280px; margin: 0 auto; padding: 120px 40px 120px }
 .closing-panel { background: #13324F; color: #ffffff; border-radius: 36px; padding: 64px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px; align-items: center }
 .closing-info { grid-column: span 7; display: flex; flex-direction: column; gap: 22px }
-.closing-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 54px; line-height: 1.04 }
+.closing-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 54px; line-height: 1.04 }
 .closing-label { display: flex; gap: 12px; align-items: center; font-size: 17px; color: #DCE3E9 }
 .closing-link { display: flex; gap: 12px; align-items: center; font-size: 17px; color: #ffffff; text-decoration: none; min-height: 44px }
 .closing-links { grid-column: span 5; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; padding-left: 40px; border-left: 1px solid rgba(255,255,255,.15) }
@@ -144,7 +144,7 @@ svg { flex:none }
 .footer { background: #0A1622; color: #C9D3DC; font-size: 15px }
 .footer-inner { max-width: 1280px; margin: 0 auto; padding: 72px 40px 40px; display: grid; grid-template-columns: 1.1fr 1fr .8fr 1.3fr; gap: 48px }
 .footer-brand { display: flex; flex-direction: column; gap: 14px }
-.footer-label { font-family: Fraunces, Georgia, serif; font-size: 26px; color: #ffffff; line-height: 1.15 }
+.footer-label { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-size: 26px; color: #ffffff; line-height: 1.15 }
 .footer-label-2 { line-height: 1.6 }
 .footer-contact { display: flex; flex-direction: column; gap: 14px }
 .footer-title { color: #ffffff; font-size: 13px; letter-spacing: .14em; text-transform: uppercase }
@@ -165,14 +165,14 @@ svg { flex:none }
 .care-link { color: #C9D3DC }
 .care-label { color: #ffffff }
 .care-kicker { margin-top: 40px }
-.care-title { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: clamp(52px, 6vw, 88px); line-height: 1; letter-spacing: -0.025em }
+.care-title { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: clamp(52px, 6vw, 88px); line-height: 1; letter-spacing: -0.025em }
 .care-lead { margin: 0; max-width: min(44vw, 540px); font-size: 20px; line-height: 1.6; color: #C9D3DC }
 .topics { display: flex; gap: 10px; flex-wrap: wrap }
 .care-label-2 { min-height: 40px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 12px; font-size: 15px; font-weight: 500; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2); color: #ffffff }
 .care-actions { display: flex; gap: 12px 32px; flex-wrap: wrap; align-items: center; margin-top: 8px }
 .treatment { max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 56px; align-items: start }
 .treatment-heading { grid-column: span 5; position: sticky; top: 40px; display: flex; flex-direction: column; gap: 18px }
-.treatment-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 52px; line-height: 1.05; letter-spacing: -0.02em }
+.treatment-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 52px; line-height: 1.05; letter-spacing: -0.02em }
 .treatment-group { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px }
 .treatment-label { min-height: 40px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 12px; font-size: 15px; font-weight: 500; background: #ffffff; border: 1px solid #E3E8EC; color: #0F2233 }
 .treatment-text { grid-column: span 7; display: flex; flex-direction: column; gap: 22px; font-size: 19px; line-height: 1.75; color: #33475A }
@@ -182,21 +182,21 @@ svg { flex:none }
 .conditions-group { max-width: 1280px; margin: 0 auto; padding: 110px 40px; display: flex; flex-direction: column; gap: 30px }
 .conditions-group-2 { display: flex; flex-direction: column; border-bottom: 1px solid #E3E8EC; margin-top: 10px }
 .conditions-group-3 { display: grid; grid-template-columns: 280px 1fr; gap: 40px; padding: 30px 0; border-top: 1px solid #E3E8EC }
-.conditions-h3 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px }
+.conditions-h3 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 30px }
 .conditions-text { margin: 0; font-size: 18px; line-height: 1.7; color: #33475A }
 .patient { max-width: 1280px; margin: 0 auto; padding: 120px 40px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 56px; align-items: center }
 .patient-video { grid-column: span 6; position: relative; display: block; border-radius: 28px; overflow: hidden; aspect-ratio: 16 / 11 }
 .patient-label { position: absolute; inset: 0; background: linear-gradient(to top, rgba(6,14,22,.7), rgba(6,14,22,0) 55%) }
 .patient-label-2 { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 84px; height: 84px; border-radius: 42px; background: rgba(255,255,255,.92); display: flex; align-items: center; justify-content: center }
 .patient-label-3 { position: absolute; left: 24px; bottom: 20px; color: #ffffff; display: flex; flex-direction: column }
-.patient-title { font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 28px }
+.patient-title { font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 400; font-size: 28px }
 .patient-label-4 { font-size: 15px; color: #D9B97F }
 .patient-copy { grid-column: span 6; display: flex; flex-direction: column; gap: 20px }
-.patient-blockquote { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 40px; line-height: 1.2; color: #0F2233 }
+.patient-blockquote { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 40px; line-height: 1.2; color: #0F2233 }
 .patient-label-5 { font-size: 14px; color: #4D5E6E }
 .care-faq { background: linear-gradient(180deg, #E9EEF2 0%, #F1F4F6 100%); border-top: 1px solid #DCE3E9; border-bottom: 1px solid #DCE3E9 }
 .care-group { grid-column: span 4; display: flex; flex-direction: column; gap: 18px }
-.care-h2 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 48px; line-height: 1.04 }
+.care-h2 { margin: 0; font-family: 'Alegreya', Georgia, serif; font-size-adjust: none; font-weight: 300; font-size: 48px; line-height: 1.04 }
 .other { max-width: 1280px; margin: 0 auto; padding: 110px 40px 0; display: flex; flex-direction: column; gap: 32px }
 .other-group { display: flex; justify-content: space-between; align-items: flex-end }
 .other-link { align-self: flex-end; display: inline-flex; align-items: center; min-height: 44px; color: #0B5FA5; font-weight: 600; font-size: 17px; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px }
@@ -237,7 +237,7 @@ svg { flex:none }
 .athletes-grid .athletes-figure-3 { aspect-ratio:2/5 }
 .faq-details[open] { border-left-color:#B8925A }
 summary::-webkit-details-marker { display:none }
-.faq-summary::after, .archive summary::after { content:"+"; display:grid; place-items:center; flex:none; width:40px; height:40px; border-radius:50%; background:#E9EEF2; font:22px Inter,sans-serif }
+.faq-summary::after, .archive summary::after { content:"+"; display:grid; place-items:center; flex:none; width:40px; height:40px; border-radius:50%; background:#E9EEF2; font:22px 'Alegreya Sans',sans-serif }
 details[open] > summary::after { content:"−"; background:#0B5FA5; color:white }
 .care-hero:not(.simple-hero) .care-title { max-width:53%; overflow-wrap:anywhere }
 .care-title em { white-space:nowrap }
@@ -245,11 +245,11 @@ details[open] > summary::after { content:"−"; background:#0B5FA5; color:white 
 .simple-hero .care-lead { max-width:62ch }
 .biography .care-image { object-position:right 35% }
 .treatment-text p { margin:0 }
-.treatment-text h2 { margin:1rem 0 0; font:400 34px Fraunces,Georgia,serif }
+.treatment-text h2 { margin:1rem 0 0; font:400 34px 'Alegreya',Georgia,serif }
 .care-hero + .treatment + .care-faq, .stories-care { border-top:1px solid #DCE3E9 }
 .stories-care { display:flex; align-items:center; gap:48px; padding-block:64px }
 .stories-care .video-card { width:38%; flex:none }
-.stories-care h2 { margin:0; font:300 44px Fraunces,Georgia,serif }
+.stories-care h2 { margin:0; font:300 44px 'Alegreya',Georgia,serif }
 .stories-care .jump-links a::after { content:" →"; margin-left:6px }
 .breadcrumbs { align-items:center; flex-wrap:wrap }
 .care-image { pointer-events:none }
@@ -285,7 +285,7 @@ details[open] > summary::after { content:"−"; background:#0B5FA5; color:white 
 /* Archives, practice and contact */
 .shell { max-width:1280px; margin:auto; padding-inline:40px }
 .section { padding-block:80px }
-.section h2 { font:300 clamp(32px,4vw,52px)/1.06 Fraunces,Georgia,serif; margin:0 0 28px }
+.section h2 { font:300 clamp(32px,4vw,52px)/1.06 'Alegreya',Georgia,serif; margin:0 0 28px }
 .section p, .section .article-text, .section li, .contact-grid { font-size:18px; line-height:1.7; color:#33475A }
 .prose, .article-text, .archive .details-body { max-width:72ch }
 .section .next-heading { margin-top:36px }
@@ -308,7 +308,7 @@ input, textarea { width:100%; padding:12px; border:1px solid #667785; border-rad
 .jump-links a { display:inline-flex; align-items:center; padding:8px 16px; background:white; border-radius:14px }
 .archive details { margin-bottom:14px; border-radius:20px; background:white; border-left:4px solid transparent }
 .archive details:target, .archive details[open] { border-color:#B8925A }
-.archive summary { display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; padding:16px 22px; font:400 23px Fraunces,Georgia,serif }
+.archive summary { display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; padding:16px 22px; font:400 23px 'Alegreya',Georgia,serif }
 .archive .details-body { padding:0 22px 22px; overflow-wrap:anywhere }
 .archive img { display:block; max-width:100%; max-height:360px; border-radius:12px }
 .archive .article-text { white-space:pre-line }
@@ -319,7 +319,7 @@ dialog { width:min(1040px,92vw,130vh); padding:0; background:transparent; color:
 dialog::backdrop { background:rgba(6,14,22,.87); backdrop-filter:blur(14px) }
 .dialog-header, .dialog-footer { display:flex; justify-content:space-between; align-items:center; gap:14px; margin:8px 6px 18px }
 .dialog-header button { width:52px; height:52px; flex:none; text-align:center; border-radius:50%; border:1px solid #ffffff80; font-size:26px }
-.dialog-header h2 { margin:4px 0 0; font:400 34px Fraunces,Georgia,serif }
+.dialog-header h2 { margin:4px 0 0; font:400 34px 'Alegreya',Georgia,serif }
 .video-topic { color:#D9B97F }
 .dialog-footer { margin-top:18px; color:#C9D3DC; font-size:15px; flex-wrap:wrap }
 .player { aspect-ratio:16/9; border-radius:24px; overflow:hidden; background:black }
@@ -481,4 +481,117 @@ dialog::backdrop { background:rgba(6,14,22,.87); backdrop-filter:blur(14px) }
 @media (max-width:700px) {
   .compact.arrow { display:inline-flex }
   .faq-section .faq-group, section .faq-group { display:none }
+}
+
+/* ===== Pedidos de Wind (2026-12-15) ===== */
+/* Logo más grande y menú fijo en escritorio: el botón de cita queda siempre a mano */
+.logo { height:64px }
+@media (min-width:701px) {
+  html { scroll-padding-top:110px }
+  .masthead { position:sticky; top:0; z-index:9; box-shadow:0 1px 0 #E3E8EC }
+  .header-inner { padding-top:12px; padding-bottom:12px }
+  .faq-heading, .treatment-heading { top:120px }
+}
+@media (max-width:700px) { .logo { height:50px } }
+/* Cabeceras internas más bajas, sin franja azul vacía */
+.care-copy { padding:40px 40px 56px; gap:20px }
+.care-hero .care-title { font-size:clamp(40px, 4.4vw, 64px) }
+@media (min-width:701px) {
+  .simple-hero .care-copy { padding-block:28px 36px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:end; gap:10px 56px }
+  .simple-hero .breadcrumbs { grid-column:1 / -1 }
+  .simple-hero .care-title { grid-column:1 }
+  .simple-hero .care-lead { grid-column:2; grid-row:2; max-width:none }
+  .simple-hero .care-actions { grid-column:2; margin-top:0 }
+}
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap }
+/* Testimonios escritos (página): foto real, extracto y texto completo */
+.relatos { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:24px; margin-top:24px }
+.relato { display:grid; grid-template-columns:96px minmax(0,1fr); gap:22px; background:#fff; border-radius:24px; padding:28px; align-items:start; box-shadow:0 1px 0 #DCE3E9, 0 12px 30px rgba(10,22,34,.05) }
+.relato:target { box-shadow:0 0 0 3px #0B5FA5 }
+.relato-foto { width:96px; height:96px; object-fit:cover; border-radius:20px; background:#E9EEF2 }
+.relato-nombre { margin:0; font:400 24px/1.2 'Alegreya', Georgia, serif; color:#0F2233 }
+.relato-sub { display:block; margin-top:6px; font-size:14px; color:#75582E }
+.relato-extracto, .relato-texto p { margin:12px 0 0; font-size:16px; line-height:1.65; color:#2A3B4C }
+.relato:has(details[open]) .relato-extracto { display:none }
+.relato-mas[open] { display:flex; flex-direction:column }
+.relato-mas[open] summary { order:2 }
+.relato-mas summary { margin-top:8px; display:inline-flex; align-items:center; min-height:44px; color:#0B5FA5; font-weight:600; text-decoration:underline; text-underline-offset:5px; cursor:pointer; list-style:none }
+.relato-mas summary::-webkit-details-marker { display:none }
+.relato-mas[open] summary { font-size:0 }
+.relato-mas[open] summary::before { content:"Mostrar menos"; font-size:16px }
+/* Carrusel de testimonios en la portada */
+.citas { padding:96px 0 40px }
+.citas-inner { max-width:1280px; margin:0 auto; padding:0 40px }
+.citas-cabeza { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:32px }
+.citas-flechas { display:flex; gap:10px }
+.citas-btn { width:52px; height:52px; border-radius:26px; background:#fff; color:#0F2233; font-size:28px; line-height:1; display:grid; place-items:center; box-shadow:0 1px 0 #DCE3E9, 0 8px 20px rgba(10,22,34,.08) }
+.citas-btn:hover { background:#0B5FA5; color:#fff }
+.citas-pista { display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 48px) / 3); gap:24px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding:4px 2px 24px }
+.citas-pista::-webkit-scrollbar { display:none }
+.cita { margin:0; scroll-snap-align:start; background:#fff; border-radius:24px; padding:28px; display:flex; flex-direction:column; gap:20px; box-shadow:0 1px 0 #DCE3E9, 0 12px 30px rgba(10,22,34,.06) }
+.cita-texto { margin:0; flex-grow:1; font:400 19px/1.5 'Alegreya', Georgia, serif; color:#0F2233 }
+.cita-pie { display:flex; gap:12px; align-items:center; font-size:15px }
+.cita-pie b { display:block; color:#0F2233 }
+.cita-pie span span { color:#4D5E6E; font-size:14px }
+.cita-foto { width:52px; height:52px; object-fit:cover; border-radius:16px; flex:none }
+.cita-link { align-self:flex-start; display:inline-flex; align-items:center; min-height:44px; font-weight:600 }
+.citas-nota { margin:4px 0 0; font-size:14px; color:#4D5E6E }
+@media (max-width:900px) { .relatos { grid-template-columns:1fr } .citas-pista { grid-auto-columns:calc((100% - 24px) / 2) } }
+@media (max-width:700px) {
+  .citas { padding:56px 0 24px } .citas-inner { padding:0 16px }
+  .citas-cabeza { align-items:flex-end }
+  .citas-pista { grid-auto-columns:86% }
+  .relato { grid-template-columns:64px minmax(0,1fr); padding:20px; gap:14px; border-radius:20px } .relato-foto { width:64px; height:64px; border-radius:16px }
+}
+.cita { position:relative } /* contiene el texto oculto de «Ver más» dentro del carrusel */
+@media (max-width:700px) { .citas .featured-h2 { font-size:36px; line-height:1.08 } }
+
+/* Paso 2: fotos del Team Chile completas, sin recorte, nombre bajo la foto */
+.athletes-grid { display:flex; flex-wrap:wrap; gap:28px 20px; align-items:flex-start }
+.athletes-grid figure, .athletes-grid .athletes-figure-3 { position:static; overflow:visible; border-radius:0; aspect-ratio:auto; margin:0; display:flex; flex-direction:column; gap:12px }
+.athletes-grid img { position:static; width:100%; height:auto; aspect-ratio:var(--r); object-fit:cover; border-radius:20px; display:block }
+.athletes-grid figure:nth-child(1) { --r:1/1;      width:calc((100% - 40px) * 1     / 3.272) }
+.athletes-grid figure:nth-child(2) { --r:960/629;  width:calc((100% - 40px) * 1.526 / 3.272) }
+.athletes-grid figure:nth-child(3) { --r:612/820;  width:calc((100% - 40px) * 0.746 / 3.272) }
+.athletes-grid figure:nth-child(4) { --r:960/601;  width:calc((100% - 40px) * 1.597 / 3.270) }
+.athletes-grid figure:nth-child(5) { --r:552/820;  width:calc((100% - 40px) * 0.673 / 3.270) }
+.athletes-grid figure:nth-child(6) { --r:1/1;      width:calc((100% - 40px) * 1     / 3.270) }
+.athletes-grid .athletes-figcaption { position:static; background:none; padding:0 4px }
+@media (max-width:700px) {
+  .athletes-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 10px }
+  .athletes-grid figure:nth-child(n) { width:auto }
+  .athletes-grid img { border-radius:14px }
+  .athletes-grid .athletes-figcaption { padding:0 2px }
+}
+
+/* Paso 4: en celular las 4 frases del título caben en 2 líneas, sin hueco bajo el título */
+@media (max-width:700px) {
+  body .hero-title, body .hero-title .slide { font-size:clamp(28px, 9.4vw, 36px); line-height:1.06 }
+}
+
+/* Paso 4: las miniaturas traían un botón de play pegado en la imagen; se recorta esa esquina para que quede uno solo */
+.video-thumb img { transform:scale(1.3); transform-origin:100% 0 }
+
+/* Letra opción 2 (Alegreya + Alegreya Sans). Alegreya Sans tiene la x baja: se agranda el texto un poco para que se lea igual que antes */
+body { font-size-adjust:0.5 }
+
+/* Revisión de Ojoloco: accesibilidad */
+/* A1: el botón del testimonio dice solo una cosa a la vez, y lo mismo para el lector de pantalla */
+.relato-mas summary, .relato-mas[open] summary { font-size:16px }
+.relato-mas[open] summary::before { content:none }
+.relato-mas .mas-cerrar, .relato-mas[open] .mas-abrir { display:none }
+.relato-mas[open] .mas-cerrar { display:inline }
+/* A2: más contraste del texto sobre fotos */
+.captions { background:rgba(10,22,34,.8) }
+.patient-label { background:linear-gradient(to top, rgba(6,14,22,.88), rgba(6,14,22,.55) 45%, rgba(6,14,22,0) 75%) }
+.video-label { background:linear-gradient(to top, rgba(6,14,22,.75), rgba(6,14,22,0) 60%) }
+/* B1: el punto ya no se monta sobre «MANUAL» */
+.hero-label-4 .wide { margin-left:0 }
+/* La miniatura de Checho en Columna también traía el play pegado en la foto */
+.patient-video img { transform:scale(1.3); transform-origin:100% 0 }
+/* M5: textos chicos en celular, mínimo 13 px */
+@media (max-width:700px) {
+  .hero-label, .credentials-label, .practice-figcaption { font-size:13px }
+  .featured-label, .hero-label-4, .athletes-label { font-size:13px }
+  .mobile-location, .footer-label-4 { font-size:14px }
 }
